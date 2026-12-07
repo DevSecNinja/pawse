@@ -46,12 +46,12 @@ current page and are not saved; only the buddy selection is stored in the URL.
 
 ## Files and regression check
 
-| File | Contents |
-| --- | --- |
-| `index.html` | The entire mockup: CSS, inline SVG and JavaScript. SVG symbols contain the faces; `walk-art` contains the approved side views. |
-| `serve-pawse.mjs` | Small local HTTP server, also reusable by the check. |
-| `check-pawse-motion.mjs` | Walking and behaviour checks using headless Edge/Chrome and CDP, with no extra dependencies. |
-| `.nojekyll` | Static GitHub Pages publishing from `main`, folder `/`; no custom deployment workflow needed. |
+| File                     | Contents                                                                                                                       |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `index.html`             | The entire mockup: CSS, inline SVG and JavaScript. SVG symbols contain the faces; `walk-art` contains the approved side views. |
+| `serve-pawse.mjs`        | Small local HTTP server, also reusable by the check.                                                                           |
+| `check-pawse-motion.mjs` | Walking and behaviour checks using headless Edge/Chrome and CDP, with no extra dependencies.                                   |
+| `.nojekyll`              | Static GitHub Pages publishing from `main`, folder `/`; no custom deployment workflow needed.                                  |
 
 The walking logic lives in `walkModels`, `legPose`, `paintWalk`, `walkProgress`,
 `advanceWalk`, `walkIn` and `stopWalk`. Miso, Kawaii pup and Labrador have four
